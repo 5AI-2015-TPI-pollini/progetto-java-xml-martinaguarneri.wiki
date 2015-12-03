@@ -5,14 +5,14 @@ The purpose of it is to produce a `JAVA Application` to get the weather of a cit
 <br><br>
 
 Those are the **mainly steps** of building my application:<br>
-1) Create Location class which contains location info (with methods to create the two URLs)
-2) Create Weather class which contains weather info and location
-3) Create Location Request class that makes Http request and creates a XML file with the answer
-4) Create Location Coordinates Draw that draws Coordinates from the XML file using XPath
-5) Create Weather Request class that makes Http request using coordinates and creates a XML file with the answer
-6) Create Weather Coordinates Draw that draws the answer from the XML file using XPath
-7) Classes test
-8) Graphic User Interface
+1) Create Location class which contains location info (with methods to create the two URLs)<br>
+2) Create Weather class which contains weather info and location<br>
+3) Create Location Request class that makes Http request and creates a XML file with the answer<br>
+4) Create Location Coordinates Draw that draws Coordinates from the XML file using XPath<br>
+5) Create Weather Request class that makes Http request using coordinates and creates a XML file with the answer<br>
+6) Create Weather Coordinates Draw that draws the answer from the XML file using XPath<br>
+7) Classes test<br>
+8) Graphic User Interface<br>
 
 
 <br>
